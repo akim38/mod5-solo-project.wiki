@@ -15,7 +15,8 @@
 | groupId       | integer    | not null                       |
 | name          | string(55) | not null, unique               |
 | date          | datetime   | not null                       |
-| description   | text       | not null
+| description   | text       | not null                       |
+| image         | url        |                                |
 
 ## `venues`
 | column name   | data type | details                        |
@@ -31,6 +32,7 @@
 | id            | integer    | not null, primary key          |
 | name          | string(55) | not null, unique               |
 | description   | string(255)| not null                       |
+| image         | url        |                                |
 
 ## `userGroups`
 | column name   | data type  | details                        |
