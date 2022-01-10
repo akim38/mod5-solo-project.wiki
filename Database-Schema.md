@@ -4,7 +4,7 @@
 | id            | integer   | not null, primary key          |
 | userName      | string(55)| not null, unique               |
 | hashedPassword| string    | not null                       |
-| email         | string    | not null, unique               |
+| email         | string(55)| not null, unique               |
 
 ## `events`
 | column name   | data type  | details                        |
