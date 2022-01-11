@@ -16,7 +16,7 @@
 | date          | datetime   | not null                       |
 | description   | text       | not null                       |
 | location      | string(55) | not null                       |
-| city          | string(55) | not null                       |
+| city          | string(55) |                                |
 | region        | string(55) | not null                       |
 | image         | url        |                                |
 
