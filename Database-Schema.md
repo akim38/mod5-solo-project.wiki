@@ -12,7 +12,7 @@
 | id            | integer    | not null, primary key          |
 | userId        | integer    | not null                       |
 | venueId       | integer    | not null                       |
-| groupId       | integer    | not null                       |
+| groupId       | integer    |                                |
 | name          | string(55) | not null, unique               |
 | date          | datetime   | not null                       |
 | description   | text       | not null                       |
