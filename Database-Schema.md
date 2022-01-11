@@ -11,20 +11,14 @@
 |---------------|------------|--------------------------------|
 | id            | integer    | not null, primary key          |
 | userId        | integer    | not null                       |
-| venueId       | integer    | not null                       |
 | groupId       | integer    |                                |
 | name          | string(55) | not null, unique               |
 | date          | datetime   | not null                       |
 | description   | text       | not null                       |
+| location      | string(55) | not null                       |
+| city          | string(55) | not null                       |
+| region        | string(55) | not null                       |
 | image         | url        |                                |
-
-## `venues`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| location      | string(55)| not null                       |
-| city          | string(55)| not null                       |
-| region        | string(55)| not null                       |
 
 ## `groups`
 | column name   | data type  | details                        |
