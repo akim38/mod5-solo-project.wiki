@@ -1,5 +1,5 @@
 # MVP List
-PokeMeetup is a website based off [Meetup](https://www.meetup.com/)for Pokemon trainers and fans to find or create Pokemon related events or groups. 
+PokeMeetup is a website based off [Meetup](https://www.meetup.com/) for Pokemon trainers and fans to find or create Pokemon related events or groups. 
 
 ## 1. Log in and Sign up  
 * Users can sign up for an account. 
